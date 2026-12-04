@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <bill>
+    <code>13234</code>
+    <unit>علبة</unit>
+    <count>1</count>
+    <date>01/00/2000</date>
+    <sale>125.0000</sale>
+    <d_q>0.0000</d_q>
+    <d_n>0</d_n>
+    <disc_q>25.0000</disc_q>
+    <disc_n1>20.0</disc_n1>
+    <disc_n2>0</disc_n2>
+    <buy>100.0000</buy>
+    <unit_code>5</unit_code>
+    <unit_ch>1</unit_ch>
+  </bill>
+</NewDataSet>

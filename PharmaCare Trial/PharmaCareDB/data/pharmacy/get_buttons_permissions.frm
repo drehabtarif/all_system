@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Check`,1 AS `Button_Name`,1 AS `Form_Name`,1 AS `U_ID`
+md5=83aae989cf7d7ca43a1ac7d6fec32af7
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:21
+create-version=1
+source=SELECT \n 1 AS `Check`,\n 1 AS `Button_Name`,\n 1 AS `Form_Name`,\n 1 AS `U_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Check`,1 AS `Button_Name`,1 AS `Form_Name`,1 AS `U_ID`

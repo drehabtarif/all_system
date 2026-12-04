@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `StoreName`,1 AS `MedicineName`,1 AS `ex`,1 AS `QTY`,1 AS `Unit`,1 AS `Unit Price`,1 AS `New_Barcode`,1 AS `Total`,1 AS `msS_ID`,1 AS `S_ID`
+md5=df0e08993ee46bfe7ccf258c6e9e55a7
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `StoreName`,\n 1 AS `MedicineName`,\n 1 AS `ex`,\n 1 AS `QTY`,\n 1 AS `Unit`,\n 1 AS `Unit Price`,\n 1 AS `New_Barcode`,\n 1 AS `Total`,\n 1 AS `msS_ID`,\n 1 AS `S_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `StoreName`,1 AS `MedicineName`,1 AS `ex`,1 AS `QTY`,1 AS `Unit`,1 AS `Unit Price`,1 AS `New_Barcode`,1 AS `Total`,1 AS `msS_ID`,1 AS `S_ID`

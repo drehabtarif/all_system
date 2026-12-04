@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Ex_ID`,1 AS `Type`,1 AS `Name`,1 AS `Amount`,1 AS `Date`,1 AS `E_ID`,1 AS `Description`,1 AS `Notes`
+md5=62df5e09fa986e7535b0fc327e3178dd
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `Ex_ID`,\n 1 AS `Type`,\n 1 AS `Name`,\n 1 AS `Amount`,\n 1 AS `Date`,\n 1 AS `E_ID`,\n 1 AS `Description`,\n 1 AS `Notes`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Ex_ID`,1 AS `Type`,1 AS `Name`,1 AS `Amount`,1 AS `Date`,1 AS `E_ID`,1 AS `Description`,1 AS `Notes`

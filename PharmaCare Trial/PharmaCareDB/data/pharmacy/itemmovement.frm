@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `M_ID`,1 AS `MedicineName`,1 AS `StoreName`,1 AS `Expiredate`,1 AS `D_DName`,1 AS `Inv_Type`,1 AS `Qty`,1 AS `Unit`,1 AS `price`,1 AS `Date`,1 AS `BillDate`,1 AS `NUM`,1 AS `Name`,1 AS `mQty`,1 AS `mUnit`
+md5=fcc37af4d4a97098664a51fef63554ed
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:21
+create-version=1
+source=SELECT \n 1 AS `M_ID`,\n 1 AS `MedicineName`,\n 1 AS `StoreName`,\n 1 AS `Expiredate`,\n 1 AS `D_DName`,\n 1 AS `Inv_Type`,\n 1 AS `Qty`,\n 1 AS `Unit`,\n 1 AS `price`,\n 1 AS `Date`,\n 1 AS `BillDate`,\n 1 AS `NUM`,\n 1 AS `Name`,\n 1 AS `mQty`,\n 1 AS `mUnit`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `M_ID`,1 AS `MedicineName`,1 AS `StoreName`,1 AS `Expiredate`,1 AS `D_DName`,1 AS `Inv_Type`,1 AS `Qty`,1 AS `Unit`,1 AS `price`,1 AS `Date`,1 AS `BillDate`,1 AS `NUM`,1 AS `Name`,1 AS `mQty`,1 AS `mUnit`

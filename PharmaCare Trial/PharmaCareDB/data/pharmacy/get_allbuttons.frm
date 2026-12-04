@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Forms_ID`,1 AS `FormArabicName`,1 AS `FormEnglishName`,1 AS `Open`,1 AS `Save`,1 AS `Update`,1 AS `Delete`,1 AS `Barcode`,1 AS `Deliver`,1 AS `ExportExcel`,1 AS `Print`,1 AS `Show`,1 AS `Transfer`
+md5=21773b3916a644a0a741d97286f9eb22
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:21
+create-version=1
+source=SELECT \n 1 AS `Forms_ID`,\n 1 AS `FormArabicName`,\n 1 AS `FormEnglishName`,\n 1 AS `Open`,\n 1 AS `Save`,\n 1 AS `Update`,\n 1 AS `Delete`,\n 1 AS `Barcode`,\n 1 AS `Deliver`,\n 1 AS `ExportExcel`,\n 1 AS `Print`,\n 1 AS `Show`,\n 1 AS `Transfer`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Forms_ID`,1 AS `FormArabicName`,1 AS `FormEnglishName`,1 AS `Open`,1 AS `Save`,1 AS `Update`,1 AS `Delete`,1 AS `Barcode`,1 AS `Deliver`,1 AS `ExportExcel`,1 AS `Print`,1 AS `Show`,1 AS `Transfer`

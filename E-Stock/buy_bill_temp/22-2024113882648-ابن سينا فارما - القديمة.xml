@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <bill>
+    <code>3231</code>
+    <count>5</count>
+    <date>01/10/2027</date>
+    <bouns>0.00</bouns>
+    <sale>33.0000</sale>
+    <d_q>0.0000</d_q>
+    <d_n>0.0000</d_n>
+    <disc_q>6.6000</disc_q>
+    <disc_n1>20.0</disc_n1>
+    <disc_n2>0</disc_n2>
+    <buy>26.4000</buy>
+  </bill>
+</NewDataSet>

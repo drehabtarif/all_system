@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Profit`,1 AS `InvoiceDate`
+md5=cc3a3656e0416d6a4b032af4c12f7fbe
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:22
+create-version=1
+source=SELECT \n 1 AS `Profit`,\n 1 AS `InvoiceDate`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Profit`,1 AS `InvoiceDate`

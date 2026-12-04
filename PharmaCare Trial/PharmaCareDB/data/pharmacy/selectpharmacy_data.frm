@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `ChkRecetPrint`,1 AS `Footer`,1 AS `logoReciept`,1 AS `ChkUser`,1 AS `P_ID`,1 AS `PharmacyName`,1 AS `OwnerName`,1 AS `Phone`,1 AS `Mobile`,1 AS `Address`,1 AS `Fax`,1 AS `EMail`,1 AS `Logo`,1 AS `Notes`,1 AS `Mobile2`,1 AS `Mobile3`
+md5=8665975e6ea94278fd06ce5b8dde6b8c
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `ChkRecetPrint`,\n 1 AS `Footer`,\n 1 AS `logoReciept`,\n 1 AS `ChkUser`,\n 1 AS `P_ID`,\n 1 AS `PharmacyName`,\n 1 AS `OwnerName`,\n 1 AS `Phone`,\n 1 AS `Mobile`,\n 1 AS `Address`,\n 1 AS `Fax`,\n 1 AS `EMail`,\n 1 AS `Logo`,\n 1 AS `Notes`,\n 1 AS `Mobile2`,\n 1 AS `Mobile3`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `ChkRecetPrint`,1 AS `Footer`,1 AS `logoReciept`,1 AS `ChkUser`,1 AS `P_ID`,1 AS `PharmacyName`,1 AS `OwnerName`,1 AS `Phone`,1 AS `Mobile`,1 AS `Address`,1 AS `Fax`,1 AS `EMail`,1 AS `Logo`,1 AS `Notes`,1 AS `Mobile2`,1 AS `Mobile3`

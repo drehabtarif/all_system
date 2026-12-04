@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `BillDate`,1 AS `PackageQty`,1 AS `UnitQty`,1 AS `medicine_Units`,1 AS `PurshasePriceWZOUTDiscount`,1 AS `Name`,1 AS `Expiredate`,1 AS `MedicineName`,1 AS `Parcode`,1 AS `U_ID`
+md5=848750a147f7fd18c190399df352a9cc
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:22
+create-version=1
+source=SELECT \n 1 AS `BillDate`,\n 1 AS `PackageQty`,\n 1 AS `UnitQty`,\n 1 AS `medicine_Units`,\n 1 AS `PurshasePriceWZOUTDiscount`,\n 1 AS `Name`,\n 1 AS `Expiredate`,\n 1 AS `MedicineName`,\n 1 AS `Parcode`,\n 1 AS `U_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `BillDate`,1 AS `PackageQty`,1 AS `UnitQty`,1 AS `medicine_Units`,1 AS `PurshasePriceWZOUTDiscount`,1 AS `Name`,1 AS `Expiredate`,1 AS `MedicineName`,1 AS `Parcode`,1 AS `U_ID`

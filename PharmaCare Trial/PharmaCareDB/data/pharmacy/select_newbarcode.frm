@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `NewBarcode_ID`,1 AS `M_ID`,1 AS `New_Barcode`,1 AS `E_Date`
+md5=36e0cd3df660bf896e06489d4a56aa13
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `NewBarcode_ID`,\n 1 AS `M_ID`,\n 1 AS `New_Barcode`,\n 1 AS `E_Date`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `NewBarcode_ID`,1 AS `M_ID`,1 AS `New_Barcode`,1 AS `E_Date`

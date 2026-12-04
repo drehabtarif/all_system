@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select (sum(`pharmacy`.`customeraccounts`.`Debit`) - sum(`pharmacy`.`customeraccounts`.`Credit`)) AS `sum`,`pharmacy`.`customeraccounts`.`C_ID` AS `C_ID` from `pharmacy`.`customeraccounts` group by `pharmacy`.`customeraccounts`.`C_ID`
+md5=d6657020ea81863b1744563594600e4a
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=1
+with_check_option=0
+timestamp=2026-12-04 20:00:54
+create-version=1
+source=select (sum(`customeraccounts`.`Debit`) - sum(`customeraccounts`.`Credit`)) AS `sum`,`customeraccounts`.`C_ID` AS `C_ID` from `customeraccounts` group by `customeraccounts`.`C_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select (sum(`pharmacy`.`customeraccounts`.`Debit`) - sum(`pharmacy`.`customeraccounts`.`Credit`)) AS `sum`,`pharmacy`.`customeraccounts`.`C_ID` AS `C_ID` from `pharmacy`.`customeraccounts` group by `pharmacy`.`customeraccounts`.`C_ID`

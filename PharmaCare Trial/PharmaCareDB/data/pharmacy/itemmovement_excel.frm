@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `M_ID`,1 AS `MedicineName`,1 AS `DelCus`,1 AS `TYPE`,1 AS `QTY`,1 AS `PurshasePriceWZDiscount`,1 AS `BillDate`
+md5=c1ebd6ea7efde13573df004caa758770
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:21
+create-version=1
+source=SELECT \n 1 AS `M_ID`,\n 1 AS `MedicineName`,\n 1 AS `DelCus`,\n 1 AS `TYPE`,\n 1 AS `QTY`,\n 1 AS `PurshasePriceWZDiscount`,\n 1 AS `BillDate`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `M_ID`,1 AS `MedicineName`,1 AS `DelCus`,1 AS `TYPE`,1 AS `QTY`,1 AS `PurshasePriceWZDiscount`,1 AS `BillDate`

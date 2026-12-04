@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Total`,1 AS `Dis`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `BillDate`,1 AS `User_ID`
+md5=a684bfbebc5a8e8e6df5a7ea80701536
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:21
+create-version=1
+source=SELECT \n 1 AS `Total`,\n 1 AS `Dis`,\n 1 AS `PaidValue`,\n 1 AS `RemainValue`,\n 1 AS `BillDate`,\n 1 AS `User_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Total`,1 AS `Dis`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `BillDate`,1 AS `User_ID`

@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select (sum(`pharmacy`.`delegateaccount`.`Credit`) - sum(`pharmacy`.`delegateaccount`.`Debit`)) AS `sum`,`pharmacy`.`delegateaccount`.`D_ID` AS `D_ID` from `pharmacy`.`delegateaccount` group by `pharmacy`.`delegateaccount`.`D_ID`
+md5=1cec3f9b05575938c2a609e2e0b87269
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=1
+with_check_option=0
+timestamp=2026-12-04 20:00:54
+create-version=1
+source=select (sum(`delegateaccount`.`Credit`) - sum(`delegateaccount`.`Debit`)) AS `sum`,`delegateaccount`.`D_ID` AS `D_ID` from `delegateaccount` group by `delegateaccount`.`D_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select (sum(`pharmacy`.`delegateaccount`.`Credit`) - sum(`pharmacy`.`delegateaccount`.`Debit`)) AS `sum`,`pharmacy`.`delegateaccount`.`D_ID` AS `D_ID` from `pharmacy`.`delegateaccount` group by `pharmacy`.`delegateaccount`.`D_ID`

@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `E_ID`,1 AS `Name`,1 AS `Phone`,1 AS `Mobile`,1 AS `Email`,1 AS `Salary`,1 AS `BirthDate`,1 AS `Qualification`,1 AS `Notes`
+md5=f4ce6a0cf69629dc05cc2be1b722dcbd
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `E_ID`,\n 1 AS `Name`,\n 1 AS `Phone`,\n 1 AS `Mobile`,\n 1 AS `Email`,\n 1 AS `Salary`,\n 1 AS `BirthDate`,\n 1 AS `Qualification`,\n 1 AS `Notes`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `E_ID`,1 AS `Name`,1 AS `Phone`,1 AS `Mobile`,1 AS `Email`,1 AS `Salary`,1 AS `BirthDate`,1 AS `Qualification`,1 AS `Notes`

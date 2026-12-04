@@ -1,0 +1,628 @@
+Date :>> 08/09/2015 12:00:27 م   Error:>> Could not find any resources appropriate for the specified culture or the neutral culture.  Make sure "Pharmacy.Resource.resources" was correctly embedded or linked into assembly "Pharmacare" at compile time, or that all the satellite assemblies required are loadable and fully signed.   Form:>> ReturnedReport
+      No Data 
+
+Date :>> 12/5/2015 12:59:55 PM   Error:>> Column named  Barcode cannot be found.
+Parameter name: columnName   Form:>> PurBill
+      No Data 
+
+Date :>> 12/5/2015 1:00:17 PM   Error:>> Column named  Barcode cannot be found.
+Parameter name: columnName   Form:>> PurBill
+      No Data 
+
+Date :>> 12/5/2015 1:00:31 PM   Error:>> Column named  Barcode cannot be found.
+Parameter name: columnName   Form:>> PurBill
+      No Data 
+
+Date :>> 04/02/2016 11:15:58 ص   Error:>> Could not find any resources appropriate for the specified culture or the neutral culture.  Make sure "Pharmacy.Resource.resources" was correctly embedded or linked into assembly "Pharmacare" at compile time, or that all the satellite assemblies required are loadable and fully signed.   Form:>> FormReportEmployeeStore
+      No Data 
+
+Date :>> 04/02/2016 11:16:32 ص   Error:>> Could not find any resources appropriate for the specified culture or the neutral culture.  Make sure "Pharmacy.Resource.resources" was correctly embedded or linked into assembly "Pharmacare" at compile time, or that all the satellite assemblies required are loadable and fully signed.   Form:>> FormReportEmployeeStore
+      No Data 
+
+Date :>> 04/02/2016 11:16:44 ص   Error:>> Could not find any resources appropriate for the specified culture or the neutral culture.  Make sure "Pharmacy.Resource.resources" was correctly embedded or linked into assembly "Pharmacare" at compile time, or that all the satellite assemblies required are loadable and fully signed.   Form:>> FormReportEmployeeStore
+      No Data 
+
+Date :>> 18/02/2016 03:55:41 م   Error:>> Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index   Form:>> Customers
+      No Data 
+
+Date :>> 18/02/2016 04:00:04 م   Error:>> Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index   Form:>> Customers
+      No Data 
+
+Date :>> 21/02/2016 12:16:24 م   Error:>> System.Net.WebException: The operation has timed out
+   at System.Net.HttpWebRequest.GetResponse()
+   at ComplaintTicket.TicketAr.GetComputer_InternetIP() in D:\All Programs\Pharmacare\PharmaCare 21-2-2016_With Barcode FR\PharmaCare 14-1-2016_With Barcode FR\WindowsFormsApplication1\UserInterface\Ticket_Ar.cs:line 153
+   at ComplaintTicket.TicketAr.SendTicketButton() in D:\All Programs\Pharmacare\PharmaCare 21-2-2016_With Barcode FR\PharmaCare 14-1-2016_With Barcode FR\WindowsFormsApplication1\UserInterface\Ticket_Ar.cs:line 124
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean ignoreSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> TicketAr
+      No Data 
+
+Date :>> 8/3/2016 1:40:08 PM   Error:>> Table 'pharmacy.general_setting' doesn't exist   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>Arabic
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 05/09/2016 11:32:26 ص   Error:>> startIndex cannot be larger than length of string.
+Parameter name: startIndex   Form:>> PurBill
+      No Data 
+
+Date :>> 05/09/2016 11:32:51 ص   Error:>> startIndex cannot be larger than length of string.
+Parameter name: startIndex   Form:>> PurBill
+      No Data 
+
+Date :>> 05/09/2016 11:37:38 ص   Error:>> startIndex cannot be larger than length of string.
+Parameter name: startIndex   Form:>> PurBill
+      No Data 
+
+Date :>> 05/09/2016 12:24:16 م   Error:>> startIndex cannot be larger than length of string.
+Parameter name: startIndex   Form:>> PurBill
+      No Data 
+
+Date :>> 05/09/2016 12:37:30 م   Error:>> startIndex cannot be larger than length of string.
+Parameter name: startIndex   Form:>> PurBill
+      No Data 
+
+Date :>> 9/7/2016 9:48:47 AM   Error:>> Procedure or function '`Insert_user_logs`' cannot be found in database '`pharmacy`'.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 9:49:48 AM   Error:>> Fill: SelectCommand.Connection property has not been initialized.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 9:49:49 AM   Error:>> Fill: SelectCommand.Connection property has not been initialized.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 9:49:50 AM   Error:>> Fill: SelectCommand.Connection property has not been initialized.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 9:49:53 AM   Error:>> Fill: SelectCommand.Connection property has not been initialized.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 9:49:54 AM   Error:>> Fill: SelectCommand.Connection property has not been initialized.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 9:49:54 AM   Error:>> Fill: SelectCommand.Connection property has not been initialized.   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>English
+      Control :>>ChkRemember   Data :>>True
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>adminn
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/7/2016 1:34:24 PM   Error:>> System.BadImageFormatException: Corrupt .resources file. Unable to read resources from this file because of invalid header information. Try regenerating the .resources file. ---> System.IO.EndOfStreamException: Unable to read beyond the end of the stream.
+   at System.IO.BinaryReader.FillBuffer(Int32 numBytes)
+   at System.IO.BinaryReader.ReadInt32()
+   at System.Resources.ResourceReader._ReadResources()
+   at System.Resources.ResourceReader.ReadResources()
+   at System.Resources.ResourceReader.ReadResources()
+   at System.Resources.ResourceReader..ctor(Stream stream, Dictionary`2 resCache)
+   at System.Resources.RuntimeResourceSet..ctor(Stream stream)
+   at System.Resources.ManifestBasedResourceGroveler.CreateResourceSet(Stream store, Assembly assembly)
+   at System.Resources.ManifestBasedResourceGroveler.GrovelForResourceSet(CultureInfo culture, Dictionary`2 localResourceSets, Boolean tryParents, Boolean createIfNotExists, StackCrawlMark& stackMark)
+   at System.Resources.ResourceManager.InternalGetResourceSet(CultureInfo requestedCulture, Boolean createIfNotExists, Boolean tryParents, StackCrawlMark& stackMark)
+   at System.Resources.ResourceManager.InternalGetResourceSet(CultureInfo culture, Boolean createIfNotExists, Boolean tryParents)
+   at System.Resources.ResourceManager.GetObject(String name, CultureInfo culture, Boolean wrapUnmanagedMemStream)
+   at System.Resources.ResourceManager.GetObject(String name, CultureInfo culture)
+   at Pharmacy.Properties.Resources.get_PharmacareSplash() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\Properties\Resources.Designer.cs:line 1118
+   at SplashScreenThreaded.SplashScreenForm.InitializeComponent() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.designer.cs:line 87
+   at SplashScreenThreaded.SplashScreenForm..ctor() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 28
+   at SplashScreenThreaded.SplashScreen.ShowSplashScreen() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\Extras\SplashScreen.cs:line 34
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> 
+      No Data 
+
+Date :>> 9/7/2016 1:34:32 PM   Error:>> System.BadImageFormatException: Corrupt .resources file. Unable to read resources from this file because of invalid header information. Try regenerating the .resources file. ---> System.IO.EndOfStreamException: Unable to read beyond the end of the stream.
+   at System.IO.BinaryReader.FillBuffer(Int32 numBytes)
+   at System.IO.BinaryReader.ReadInt32()
+   at System.Resources.ResourceReader._ReadResources()
+   at System.Resources.ResourceReader.ReadResources()
+   at System.Resources.ResourceReader.ReadResources()
+   at System.Resources.ResourceReader..ctor(Stream stream, Dictionary`2 resCache)
+   at System.Resources.RuntimeResourceSet..ctor(Stream stream)
+   at System.Resources.ManifestBasedResourceGroveler.CreateResourceSet(Stream store, Assembly assembly)
+   at System.Resources.ManifestBasedResourceGroveler.GrovelForResourceSet(CultureInfo culture, Dictionary`2 localResourceSets, Boolean tryParents, Boolean createIfNotExists, StackCrawlMark& stackMark)
+   at System.Resources.ResourceManager.InternalGetResourceSet(CultureInfo requestedCulture, Boolean createIfNotExists, Boolean tryParents, StackCrawlMark& stackMark)
+   at System.Resources.ResourceManager.InternalGetResourceSet(CultureInfo culture, Boolean createIfNotExists, Boolean tryParents)
+   at System.Resources.ResourceManager.GetObject(String name, CultureInfo culture, Boolean wrapUnmanagedMemStream)
+   at System.Resources.ResourceManager.GetObject(String name, CultureInfo culture)
+   at Pharmacy.Properties.Resources.get_PharmacareSplash() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\Properties\Resources.Designer.cs:line 1118
+   at SplashScreenThreaded.SplashScreenForm.InitializeComponent() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.designer.cs:line 87
+   at SplashScreenThreaded.SplashScreenForm..ctor() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 28
+   at SplashScreenThreaded.SplashScreen.ShowSplashScreen() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\Extras\SplashScreen.cs:line 34
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> 
+      No Data 
+
+Date :>> 9/7/2016 1:34:53 PM   Error:>> System.BadImageFormatException: Corrupt .resources file. Unable to read resources from this file because of invalid header information. Try regenerating the .resources file. ---> System.IO.EndOfStreamException: Unable to read beyond the end of the stream.
+   at System.IO.BinaryReader.FillBuffer(Int32 numBytes)
+   at System.IO.BinaryReader.ReadInt32()
+   at System.Resources.ResourceReader._ReadResources()
+   at System.Resources.ResourceReader.ReadResources()
+   at System.Resources.ResourceReader.ReadResources()
+   at System.Resources.ResourceReader..ctor(Stream stream, Dictionary`2 resCache)
+   at System.Resources.RuntimeResourceSet..ctor(Stream stream)
+   at System.Resources.ManifestBasedResourceGroveler.CreateResourceSet(Stream store, Assembly assembly)
+   at System.Resources.ManifestBasedResourceGroveler.GrovelForResourceSet(CultureInfo culture, Dictionary`2 localResourceSets, Boolean tryParents, Boolean createIfNotExists, StackCrawlMark& stackMark)
+   at System.Resources.ResourceManager.InternalGetResourceSet(CultureInfo requestedCulture, Boolean createIfNotExists, Boolean tryParents, StackCrawlMark& stackMark)
+   at System.Resources.ResourceManager.InternalGetResourceSet(CultureInfo culture, Boolean createIfNotExists, Boolean tryParents)
+   at System.Resources.ResourceManager.GetObject(String name, CultureInfo culture, Boolean wrapUnmanagedMemStream)
+   at System.Resources.ResourceManager.GetObject(String name, CultureInfo culture)
+   at Pharmacy.Properties.Resources.get_PharmacareSplash() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\Properties\Resources.Designer.cs:line 1118
+   at SplashScreenThreaded.SplashScreenForm.InitializeComponent() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.designer.cs:line 87
+   at SplashScreenThreaded.SplashScreenForm..ctor() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 28
+   at SplashScreenThreaded.SplashScreen.ShowSplashScreen() in D:\Programms\Pharmacy\PharmaCare 07-09-2016\PharmaCare\WindowsFormsApplication1\Extras\SplashScreen.cs:line 34
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> 
+      No Data 
+
+Date :>> 14-09-2016 1:20:37 PM   Error:>> Column ' الكمية بالوحدة' does not belong to table Table.   Form:>> FormSales
+      No Data 
+
+Date :>> 14-09-2016 1:20:44 PM   Error:>> Column ' الكمية بالوحدة' does not belong to table Table.   Form:>> FormSales
+      No Data 
+
+Date :>> 2/22/2017 10:40:18 AM   Error:>> System.InvalidOperationException: Cross-thread operation not valid: Control 'SplashScreenForm' accessed from a thread other than the thread it was created on.
+   at System.Windows.Forms.Control.get_Handle()
+   at System.Windows.Forms.Control.get_InternalHandle()
+   at System.Windows.Forms.Control.get_CreateParams()
+   at System.Windows.Forms.Label.get_CreateParams()
+   at System.Windows.Forms.Control.SizeFromClientSize(Int32 width, Int32 height)
+   at System.Windows.Forms.Control.SizeFromClientSize(Size clientSize)
+   at System.Windows.Forms.Label.GetBordersAndPadding()
+   at System.Windows.Forms.Label.GetPreferredSizeCore(Size proposedConstraints)
+   at System.Windows.Forms.Control.GetPreferredSize(Size proposedSize)
+   at System.Windows.Forms.Label.GetPreferredSize(Size proposedSize)
+   at System.Windows.Forms.Control.get_PreferredSize()
+   at System.Windows.Forms.Label.AdjustSize()
+   at System.Windows.Forms.Label.OnTextChanged(EventArgs e)
+   at System.Windows.Forms.Control.set_Text(String value)
+   at System.Windows.Forms.Label.set_Text(String value)
+   at SplashScreenThreaded.SplashScreenForm.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in E:\All Programs\Pharmacare\PharmaCare 22-02-2017\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 110
+   at SplashScreenThreaded.SplashScreen.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in E:\All Programs\Pharmacare\PharmaCare 22-02-2017\PharmaCare\WindowsFormsApplication1\Extras\SplashScreen.cs:line 71
+   at Pharmacy.Program.Main() in E:\All Programs\Pharmacare\PharmaCare 22-02-2017\PharmaCare\WindowsFormsApplication1\Program.cs:line 39
+   at System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   at System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   at Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> SplashScreenForm
+      Control :>>label1   Data :>>بترا لصناعة البرمجيات  
+
+Date :>> 5/16/2017 1:51:12 PM   Error:>> DragDrop registration did not succeed.   Form:>> MainForm
+      Control :>>dataGridView2   Data :>>
+                                                Column1  Column2  Column3  
+      Control :>>label1   Data :>>
+
+Date :>> 5/22/2017 1:01:48 PM   Error:>> System.InvalidOperationException: Cross-thread operation not valid: Control 'SplashScreenForm' accessed from a thread other than the thread it was created on.
+   at System.Windows.Forms.Control.get_Handle()
+   at System.Windows.Forms.Control.get_InternalHandle()
+   at System.Windows.Forms.Control.get_CreateParams()
+   at System.Windows.Forms.Label.get_CreateParams()
+   at System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)
+   at System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Label.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Control.SetBounds(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Control.set_Size(Size value)
+   at System.Windows.Forms.Label.AdjustSize()
+   at System.Windows.Forms.Label.OnTextChanged(EventArgs e)
+   at System.Windows.Forms.Control.set_Text(String value)
+   at System.Windows.Forms.Label.set_Text(String value)
+   at SplashScreenThreaded.SplashScreenForm.UdpateStatusText(String Text) in D:\Peter\Projects\Pharmacare\Source\PharmaCare 2017-05-22_WithService_Settlement\PharmaCare\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 80
+   at SplashScreenThreaded.SplashScreen.UdpateStatusText(String Text) in D:\Peter\Projects\Pharmacare\Source\PharmaCare 2017-05-22_WithService_Settlement\PharmaCare\WindowsFormsApplication1\Extras\SplashScreen.cs:line 58
+   at Pharmacy.Program.Main() in D:\Peter\Projects\Pharmacare\Source\PharmaCare 2017-05-22_WithService_Settlement\PharmaCare\WindowsFormsApplication1\Program.cs:line 47
+   at System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   at System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   at Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> SplashScreenForm
+      Control :>>label1   Data :>>تم تحميل البرنامج بنجاح 
+
+Date :>> 14/9/2017 12:39:30 PM   Error:>> Table 'pharmacy.users' doesn't exist   Form:>> Login
+      Control :>>cmbLanguage   Data :>>  SelectedValue :>>
+      Control :>>cmbLanguage   Data :>>  Text :>>
+      Control :>>ChkRemember   Data :>>False
+      Control :>>labelX4   Data :>>*
+      Control :>>labelX3   Data :>>*
+      Control :>>labelX2   Data :>>Password
+      Control :>>labelX1   Data :>>User Name
+      Control :>>txtPassword   Data :>>
+      Control :>>txtName   Data :>>admin
+
+Date :>> 9/26/2017 12:07:07 PM   Error:>> Unknown column 'bm.User_ID' in 'where clause'   Form:>> Returnedsale
+      No Data 
+
+Date :>> 10/3/2017 12:36:10 PM   Error:>> Parameter 'Type_V' not found in the collection.   Form:>> AddCompany
+      Control :>>dataGridViewX1   Data :>>
+                                                
+
+Date :>> 10/3/2017 12:37:29 PM   Error:>> The connection is already open.   Form:>> AddCompany
+      Control :>>dataGridViewX1   Data :>>
+                                                
+      Control :>>dataGridViewX1   Data :>>
+                                                
+
+Date :>> 10/3/2017 12:42:19 PM   Error:>> Parameter 'Type_V' not found in the collection.   Form:>> AddCompany
+      Control :>>dataGridViewX1   Data :>>
+                                                
+
+Date :>> 10/3/2017 12:42:57 PM   Error:>> Parameter 'Type_V' not found in the collection.   Form:>> AddCompany
+      Control :>>dataGridViewX1   Data :>>
+                                                
+
+Date :>> 11/1/2017 1:09:30 PM   Error:>> System.InvalidOperationException: Cross-thread operation not valid: Control 'SplashScreenForm' accessed from a thread other than the thread it was created on.
+   at System.Windows.Forms.Control.get_Handle()
+   at System.Windows.Forms.Control.get_InternalHandle()
+   at System.Windows.Forms.Control.get_CreateParams()
+   at System.Windows.Forms.Label.get_CreateParams()
+   at System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)
+   at System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Label.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Control.SetBounds(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Control.set_Size(Size value)
+   at System.Windows.Forms.Label.AdjustSize()
+   at System.Windows.Forms.Label.OnTextChanged(EventArgs e)
+   at System.Windows.Forms.Control.set_Text(String value)
+   at System.Windows.Forms.Label.set_Text(String value)
+   at SplashScreenThreaded.SplashScreenForm.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in D:\All Programs\Pharmacare\Pharmacare_2017-11-01\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 110
+   at SplashScreenThreaded.SplashScreen.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in D:\All Programs\Pharmacare\Pharmacare_2017-11-01\WindowsFormsApplication1\Extras\SplashScreen.cs:line 71
+   at Pharmacy.Program.Main() in D:\All Programs\Pharmacare\Pharmacare_2017-11-01\WindowsFormsApplication1\Program.cs:line 39
+   at System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   at System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   at Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> SplashScreenForm
+      Control :>>label1   Data :>>بترا لصناعة البرمجيات  
+
+Date :>> 11/15/2017 3:26:11 PM   Error:>> Value cannot be null.
+Parameter name: points   Form:>> Employees
+      Control :>>dataGridViewX1   Data :>>
+                                                
+
+Date :>> 11/15/2017 3:28:13 PM   Error:>> Value cannot be null.
+Parameter name: points   Form:>> NewFormSales_Accounts
+      No Data 
+
+Date :>> 11/21/2017 3:00:42 PM   Error:>> System.InvalidOperationException: Cross-thread operation not valid: Control 'SplashScreenForm' accessed from a thread other than the thread it was created on.
+   at System.Windows.Forms.Control.get_Handle()
+   at System.Windows.Forms.Control.get_InternalHandle()
+   at System.Windows.Forms.Control.get_CreateParams()
+   at System.Windows.Forms.Label.get_CreateParams()
+   at System.Windows.Forms.Control.SizeFromClientSize(Int32 width, Int32 height)
+   at System.Windows.Forms.Control.SizeFromClientSize(Size clientSize)
+   at System.Windows.Forms.Label.GetBordersAndPadding()
+   at System.Windows.Forms.Label.GetPreferredSizeCore(Size proposedConstraints)
+   at System.Windows.Forms.Control.GetPreferredSize(Size proposedSize)
+   at System.Windows.Forms.Label.GetPreferredSize(Size proposedSize)
+   at System.Windows.Forms.Control.get_PreferredSize()
+   at System.Windows.Forms.Label.AdjustSize()
+   at System.Windows.Forms.Label.OnTextChanged(EventArgs e)
+   at System.Windows.Forms.Control.set_Text(String value)
+   at System.Windows.Forms.Label.set_Text(String value)
+   at SplashScreenThreaded.SplashScreenForm.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in D:\All Programs\Pharmacare\Pharmacare_2017-11-21\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 110
+   at SplashScreenThreaded.SplashScreen.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in D:\All Programs\Pharmacare\Pharmacare_2017-11-21\WindowsFormsApplication1\Extras\SplashScreen.cs:line 71
+   at Pharmacy.Program.Main() in D:\All Programs\Pharmacare\Pharmacare_2017-11-21\WindowsFormsApplication1\Program.cs:line 39
+   at System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   at System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   at Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> SplashScreenForm
+      Control :>>label1   Data :>>بترا لصناعة البرمجيات  
+
+Date :>> 12/5/2017 9:42:24 AM   Error:>> System.InvalidOperationException: Cross-thread operation not valid: Control 'SplashScreenForm' accessed from a thread other than the thread it was created on.
+   at System.Windows.Forms.Control.get_Handle()
+   at System.Windows.Forms.Control.get_InternalHandle()
+   at System.Windows.Forms.Control.get_CreateParams()
+   at System.Windows.Forms.Label.get_CreateParams()
+   at System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)
+   at System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Label.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Control.SetBounds(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)
+   at System.Windows.Forms.Control.set_Size(Size value)
+   at System.Windows.Forms.Label.AdjustSize()
+   at System.Windows.Forms.Label.OnTextChanged(EventArgs e)
+   at System.Windows.Forms.Control.set_Text(String value)
+   at System.Windows.Forms.Label.set_Text(String value)
+   at SplashScreenThreaded.SplashScreenForm.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in D:\All Programs\Pharmacare\Pharmacare_2017-12-05\WindowsFormsApplication1\UserInterface\SplashScreenForm.cs:line 110
+   at SplashScreenThreaded.SplashScreen.UdpateStatusTextWithStatus(String Text, TypeOfMessage tom) in D:\All Programs\Pharmacare\Pharmacare_2017-12-05\WindowsFormsApplication1\Extras\SplashScreen.cs:line 71
+   at Pharmacy.Program.Main() in D:\All Programs\Pharmacare\Pharmacare_2017-12-05\WindowsFormsApplication1\Program.cs:line 35
+   at System.AppDomain._nExecuteAssembly(RuntimeAssembly assembly, String[] args)
+   at System.AppDomain.ExecuteAssembly(String assemblyFile, Evidence assemblySecurity, String[] args)
+   at Microsoft.VisualStudio.HostingProcess.HostProc.RunUsersAssembly()
+   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.ThreadHelper.ThreadStart()   Form:>> 
+      No Data 
+
+Date :>> 12/10/2017 11:25:45 AM   Error:>> Value cannot be null.
+Parameter name: points   Form:>> ConvertExpiredToStore
+      Control :>>   Data :>>True
+
+Date :>> 12/10/2017 11:26:49 AM   Error:>> Value cannot be null.
+Parameter name: points   Form:>> ReturnedBuy2
+      No Data 
+
+Date :>> 12/10/2017 11:28:10 AM   Error:>> Value cannot be null.
+Parameter name: points   Form:>> 6221076020165
+      No Data 
+
+Date :>> 12/18/2017 12:10:02 PM   Error:>> Value was either too large or too small for an Int32.   Form:>> BillReport
+      No Data 
+
+Date :>> 1/8/2018 3:55:50 PM   Error:>> Unknown column 'NaN' in 'field list'   Form:>> NewFormSales_Accounts
+      No Data 
+
+Date :>> 1/8/2018 4:41:06 PM   Error:>> Unknown column 'NaN' in 'field list'   Form:>> NewFormSales_Accounts
+      No Data 
+
+Date :>> 1/9/2018 9:44:10 AM   Error:>> Unknown column 'NaN' in 'field list'   Form:>> NewFormSales_Accounts
+      No Data 

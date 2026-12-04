@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Total`,1 AS `Dis`,1 AS `AmountValue`,1 AS `BillDate`,1 AS `User_ID`,1 AS `Return_Cash_Amount`,1 AS `Return_Visa_Amount`
+md5=d92713499783b1ab3b4599aa4dfb492e
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:20
+create-version=1
+source=SELECT \n 1 AS `Total`,\n 1 AS `Dis`,\n 1 AS `AmountValue`,\n 1 AS `BillDate`,\n 1 AS `User_ID`,\n 1 AS `Return_Cash_Amount`,\n 1 AS `Return_Visa_Amount`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Total`,1 AS `Dis`,1 AS `AmountValue`,1 AS `BillDate`,1 AS `User_ID`,1 AS `Return_Cash_Amount`,1 AS `Return_Visa_Amount`

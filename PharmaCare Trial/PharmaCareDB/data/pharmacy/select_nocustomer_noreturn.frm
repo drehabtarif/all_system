@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `CustomerName`,1 AS `BillNum`,1 AS `AmountValue`,1 AS `BaidType`,1 AS `TYPE`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `BillDate`,1 AS `AllowedPeriod`,1 AS `MedicineName`,1 AS `QTY`,1 AS `Price`,1 AS `PType`,1 AS `Returned`,1 AS `Dis`,1 AS `Total`
+md5=e1d31d3ad7ca58dfaa7d85df6bdbebbb
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `CustomerName`,\n 1 AS `BillNum`,\n 1 AS `AmountValue`,\n 1 AS `BaidType`,\n 1 AS `TYPE`,\n 1 AS `PaidValue`,\n 1 AS `RemainValue`,\n 1 AS `BillDate`,\n 1 AS `AllowedPeriod`,\n 1 AS `MedicineName`,\n 1 AS `QTY`,\n 1 AS `Price`,\n 1 AS `PType`,\n 1 AS `Returned`,\n 1 AS `Dis`,\n 1 AS `Total`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `CustomerName`,1 AS `BillNum`,1 AS `AmountValue`,1 AS `BaidType`,1 AS `TYPE`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `BillDate`,1 AS `AllowedPeriod`,1 AS `MedicineName`,1 AS `QTY`,1 AS `Price`,1 AS `PType`,1 AS `Returned`,1 AS `Dis`,1 AS `Total`

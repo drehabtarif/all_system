@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `MSE`,1 AS `المخــزن`,1 AS `S_ID`,1 AS `ms_M_ID`,1 AS `تاريخ الصلاحية`,1 AS `الكميـه`,1 AS `الوحدة`,1 AS `Expirydate`,1 AS `M_ID`,1 AS `msS_ID`
+md5=19e381c6d4e0651e095916e7f942d5ff
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `MSE`,\n 1 AS `المخــزن`,\n 1 AS `S_ID`,\n 1 AS `ms_M_ID`,\n 1 AS `تاريخ الصلاحية`,\n 1 AS `الكميـه`,\n 1 AS `الوحدة`,\n 1 AS `Expirydate`,\n 1 AS `M_ID`,\n 1 AS `msS_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `MSE`,1 AS `المخــزن`,1 AS `S_ID`,1 AS `ms_M_ID`,1 AS `تاريخ الصلاحية`,1 AS `الكميـه`,1 AS `الوحدة`,1 AS `Expirydate`,1 AS `M_ID`,1 AS `msS_ID`

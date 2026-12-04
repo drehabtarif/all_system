@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `BillDate`,1 AS `bBillDate`,1 AS `Bill_Num`,1 AS `Customer_Bill_Number`,1 AS `dName`,1 AS `BaidType`,1 AS `AmountValue`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `Dis`,1 AS `Tax`,1 AS `uName`,1 AS `MedicineName`,1 AS `StoreName`,1 AS `Internatinal_Barcode`
+md5=eb5d6218fca8a770349caa87b43bd9d9
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `BillDate`,\n 1 AS `bBillDate`,\n 1 AS `Bill_Num`,\n 1 AS `Customer_Bill_Number`,\n 1 AS `dName`,\n 1 AS `BaidType`,\n 1 AS `AmountValue`,\n 1 AS `PaidValue`,\n 1 AS `RemainValue`,\n 1 AS `Dis`,\n 1 AS `Tax`,\n 1 AS `uName`,\n 1 AS `MedicineName`,\n 1 AS `StoreName`,\n 1 AS `Internatinal_Barcode`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `BillDate`,1 AS `bBillDate`,1 AS `Bill_Num`,1 AS `Customer_Bill_Number`,1 AS `dName`,1 AS `BaidType`,1 AS `AmountValue`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `Dis`,1 AS `Tax`,1 AS `uName`,1 AS `MedicineName`,1 AS `StoreName`,1 AS `Internatinal_Barcode`

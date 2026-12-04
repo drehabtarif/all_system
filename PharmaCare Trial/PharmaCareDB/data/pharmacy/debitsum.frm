@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `Total`,1 AS `Dis`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `BillDate`,1 AS `User_ID`,1 AS `POS`,1 AS `Cash_Chk`,1 AS `Defer_Chk`,1 AS `Visa_Chk`,1 AS `Cash_Amount`,1 AS `Visa_Amount`,1 AS `Defer_Amount`
+md5=dbc8a37c6d0b50f4be779bb6da9353ae
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:21
+create-version=1
+source=SELECT \n 1 AS `Total`,\n 1 AS `Dis`,\n 1 AS `PaidValue`,\n 1 AS `RemainValue`,\n 1 AS `BillDate`,\n 1 AS `User_ID`,\n 1 AS `POS`,\n 1 AS `Cash_Chk`,\n 1 AS `Defer_Chk`,\n 1 AS `Visa_Chk`,\n 1 AS `Cash_Amount`,\n 1 AS `Visa_Amount`,\n 1 AS `Defer_Amount`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `Total`,1 AS `Dis`,1 AS `PaidValue`,1 AS `RemainValue`,1 AS `BillDate`,1 AS `User_ID`,1 AS `POS`,1 AS `Cash_Chk`,1 AS `Defer_Chk`,1 AS `Visa_Chk`,1 AS `Cash_Amount`,1 AS `Visa_Amount`,1 AS `Defer_Amount`

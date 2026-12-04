@@ -1,0 +1,2 @@
+"C:\Users\Petra8\AppData\Local\Temp\mysqldump.exe" -u root -ppetralap -h localhost -P 3306  --default-character-set=UTF8 --routines pharmacy > "C:\Users\Petra8\Desktop\New Backup 2016-09-05 13-38-39.sql"
+exit

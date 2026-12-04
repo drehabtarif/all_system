@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select 1 AS `count`,1 AS `BillMedical_M_ID`
+md5=e25bcaf13d57fac51f919c8c8559d4b3
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-04 20:02:23
+create-version=1
+source=SELECT \n 1 AS `count`,\n 1 AS `BillMedical_M_ID`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select 1 AS `count`,1 AS `BillMedical_M_ID`
