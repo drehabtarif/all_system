@@ -52,7 +52,7 @@ Two structural decisions of this program drive everything else:
 
 | File | Bytes | Record length | Records | How it is known |
 |---|---|---|---|---|
-| `Files/DBI/tar.phy` | 27,392,000 | **856** | 32,000 | divides exactly; record 1 decodes as a drug |
+| `Files/DBI/tar.phy` | 27,392,000 | **856** | 32,000 | divides exactly; record 1 decodes as a drug; **byte-identical to `Files/DB/egypt.phar.phy`** (`cmp` reports no difference), so this copy ships the Egyptian master list, not a pharmacy's own item file |
 | `Files/DB/yaman.phar.phy` | 17,120,000 | **856** | 20,000 | divides exactly; 856-byte periodicity confirmed over the whole file |
 | `Files/DB/egypt.phar.phy`, `saudia.phar.phy` | 27,392,000 | **856** | 32,000 | same layout, same period |
 | `Files/DB/sudan.phar.phy`, `oman.phar.phy`, `bahrein.phar.phy`, `empty.tar.phy` | 25,680,000 | **856** | 30,000 | same layout |
@@ -69,6 +69,8 @@ Two structural decisions of this program drive everything else:
 | `Files/DB/ihelp.phy` | 0 | — | — | empty |
 
 The 856-byte item record is the one layout that can be proven end to end, because 20,000–32,000 real records ship in the file.
+
+**Where the sales/purchase strides are contested.** 49,850,000 = 1,000 × 49,850 = 997 × 50,000; 26,170,000 = 1,000 × 26,170 = 2,617 × 10,000. The sibling schema analysis in `analysis/04-titan/schema.md` proposes 997 × 50,000 for sales and 2,617 × 10,000 for purchases; this document leans to 1,000 because it divides all three working files (`salesfull`, `pruchworld`, `customers.w`) by the same stride. Neither reading can be settled from this copy: the files are empty, so there is no record boundary to check a value against.
 
 ### 2.3 The item record, 856 bytes (verified by decoding real records)
 
@@ -93,7 +95,7 @@ So: **the first 130 bytes are four text fields and a barcode, the last 60 bytes 
 ### 2.4 What the file set means
 
 - `Files/DB/*.phar.phy` and `*.cosmo.phy` = **country drug dictionaries** (Egypt, Saudi, Sudan, Oman, Bahrain, Iraq, Yemen) with 20,000–32,000 items each. These are read-only reference data: the drug name, Arabic name, company, ingredient, barcode and classification are shipped, the pharmacy's own prices and stock are not.
-- `Files/DB/tar.phy` + `Files/DBI/tar.phy` = the **live item master** (32,000 slots) the pharmacy actually trades from.
+- `Files/DBI/tar.phy` = the item master the program reads at runtime (32,000 slots, addressed by slot index). In *this* copy it is byte-identical to `Files/DB/egypt.phar.phy`, i.e. the shipped Egyptian drug list — a fresh install starts from that list and the pharmacy's own prices and stock are written into the same 856-byte slots.
 - `Files/DBI/salesfull.phy`, `pruchworld.phy`, `customers.w.phy` = the three big working tables (sales, purchases, customers), pre-sized and empty in this copy.
 - `Files/DBI/ShogUser.phy` = users; `Files/DBI/MRDINFO.phy` = patients (`mnuMarids`); `Files/DBI/PI3.phy` = small settings block; `Files/DBI/titanver.phy` = build number.
 - `Files/DB/Restore.bak` (86,016 bytes) = the template used when restoring a blank data set.
@@ -410,6 +412,8 @@ Totals: **19 top-level menus, 222 items, 661 menu controls across the whole exe.
 | `صافي القيمة` / `الصافي` | line net | `Double` |
 | `الوحدة` / `العبوة` | pack vs single unit; the arrow-key strip switches between them | `Int16` factor |
 
+The record behind that grid is the `VVV` line array whose field names are verified (section 10.1): `MaNo` (item slot in `tar.phy`), `Pak`, `Unit`, `SUnit`, `Price`, `Disc`, `Sum`, `Others` — plus the batch and expiry the grid shows.
+
 ### 4.4 Totals block (verified captions, position: bottom of the printed document and bottom right of the screen)
 
 | Row | Caption |
@@ -462,7 +466,7 @@ A small popup that appears when an item is added, holding quantity and expiry. T
 
 Header (inferred from captions + menus): `اسم المورد` / `اسم الشركة` (supplier, from the supplier table), `رقم فاتورة المورد`, `تاريخ الفاتورة`, `المخزن` (store/warehouse — the program can be switched from pharmacy to store mode: `MNuASMakhzan`), `خصم الشراء` (purchase discount, per line and per invoice), `الضريبة` (VAT flag per item), `طريقة الدفع`, `المندوب`.
 
-Line grid (verified captions): `الصنف` · `الباتش` · `الصلاحية` · `الكمية` · `سعر الشراء` · `خصم الشراء` · `سعر البيع` · `هامش الربح` · `الضريبة` · `الاجمالي`. The purchase screen is the one that writes the **selling price** back to the item master, which is why it carries the `تسعير` menu and the "copy price to item card" actions.
+Line grid (verified captions): `الصنف` · `الباتش` · `الصلاحية` · `الكمية` · `سعر الشراء` · `خصم الشراء` · `سعر البيع` · `هامش الربح` · `الضريبة` · `الاجمالي`. The purchase screen is the one that writes the **selling price** back to the item master, which is why it carries the `تسعير` menu and the "copy price to item card" actions. The line is the same `VVV` record as on the sales screen (section 10.1), so the purchase price and the purchase discount land in the same `Price` / `Disc` slots with the invoice type deciding how they are read.
 
 Totals block: same five rows as the sales invoice (`المجموع Total`, `الخصم Total Disc`, `ضريبة ق مضافة Total VAT`, `الصافي بالضريبة Net with VAT`, then paid/credit).
 
@@ -545,7 +549,28 @@ The cash account tree is fixed in the program, not user-defined (verified from t
 
 ## 10. Field → storage mapping
 
-Because there are no column names, the mapping below is screen field → **file + record slot**. Only section 2.3 (the item record) is proven to the byte; the rest is inferred from record length and from the fact that a VB6 random file writes fields in `Type` declaration order.
+### 10.1 Field names that are actually in the binary (verified)
+
+VB6 compiles its error-handler expressions into plain strings, and a few of them leak the real field names of the invoice-line and customer arrays. These are read verbatim out of `Phye.exe`:
+
+| Expression | What it proves |
+|---|---|
+| `VVV(I).MaNo` | the invoice line array is `VVV`; field 1 is the **item number** |
+| `VVV(I).Pak` | pack / package factor |
+| `VVV(I).Unit` / `VVV(I).SUnit` | unit and secondary (sub) unit |
+| `VVV(I).Price` | line price |
+| `VVV(I).Disc` | line discount |
+| `VVV(I).Sum` | line sum |
+| `VVV(I).Others` | a free "other" amount on the line |
+| `Drug(VVV(I).MaNo).TName` | the item name is reached by indexing the item table with the line's `MaNo`, so **the item key is the `tar.phy` slot number** — there is no separate id column |
+| `Drug(G).Store` | the item record carries a store field |
+| `TypeAmil(i).Name`, `TypeAmil(L).Rasid` | customer/delegate type array: name plus running balance (`Rasid`) |
+
+So a sales or purchase line record holds, in this order, the item slot number, pack factor, unit, sub-unit, price, discount, sum and an "others" amount, plus the batch and expiry the screen shows. That is the concrete answer to "which column is this field": the field order is verified, the byte offsets inside the 997/1,000-byte record are not.
+
+### 10.2 Screen field → file and slot
+
+Because there are no column names, the mapping below is screen field → **file + record slot**. Only section 2.3 (the item record) is proven to the byte; the rest is inferred from record length and from the field order in 10.1.
 
 | Screen field | File | Slot | Type | Status |
 |---|---|---|---|---|
@@ -578,6 +603,7 @@ Because there are no column names, the mapping below is screen field → **file 
 - The **sales invoice screen menu** (124 items) and the **purchase invoice screen menu** (113 items), with captions.
 - The **.phy format**: headerless fixed-length records; the 856-byte item record with four text fields, a barcode `Double`, a numeric block and a 60-byte classification; verified record lengths for all 15 data files that divide cleanly; the fact that sales, purchases and customers ship empty.
 - Every printed-document caption and totals row in section 9, the account-tree names in section 8, and the guard messages in 4.6.
+- The **invoice-line field names and their order** (`VVV(I).MaNo`, `.Pak`, `.Unit`, `.SUnit`, `.Price`, `.Disc`, `.Sum`, `.Others`), the fact that an item is addressed by its `tar.phy` slot number (`Drug(VVV(I).MaNo).TName`), and the customer balance field (`TypeAmil(L).Rasid`) — all read as literal strings out of the exe.
 
 **Inferred**
 
